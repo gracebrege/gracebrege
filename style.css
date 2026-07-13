@@ -60,6 +60,11 @@ h1 {
   display: flex;
 }
 
+.socials svg {
+  display: block;
+  overflow: visible;
+}
+
 .socials a:hover {
   color: #bbb;
 }
