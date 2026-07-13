@@ -7,9 +7,9 @@ body {
   min-height: 100vh;
   display: flex;
   justify-content: center;
-  background: #f4f1ec;
-  color: #1a1a1a;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #000;
+  color: #fff;
+  font-family: "Amiri", "Georgia", serif;
 }
 
 .card {
@@ -22,18 +22,28 @@ body {
   text-align: center;
 }
 
+.avatar-wrap {
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+}
+
 .avatar {
-  width: 128px;
-  height: 128px;
+  width: 200px;
+  height: 200px;
   border-radius: 50%;
   object-fit: cover;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 4px 24px rgba(255, 255, 255, 0.08);
 }
 
 h1 {
-  margin: 16px 0 0;
-  font-size: 1.5rem;
-  font-weight: 600;
+  margin: -18px 0 0;
+  font-family: "Amiri", "Georgia", serif;
+  font-weight: 700;
+  font-size: 2.1rem;
+  letter-spacing: 0.02em;
+  color: #fff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
 }
 
 .socials {
@@ -43,12 +53,12 @@ h1 {
 }
 
 .socials a {
-  color: #1a1a1a;
+  color: #fff;
   display: flex;
 }
 
 .socials a:hover {
-  color: #555;
+  color: #bbb;
 }
 
 .links {
@@ -65,17 +75,17 @@ h1 {
   gap: 14px;
   width: 100%;
   padding: 12px 16px;
-  background: #fff;
+  background: #111;
+  border: 1px solid #2a2a2a;
   border-radius: 14px;
   text-decoration: none;
-  color: #1a1a1a;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  color: #fff;
+  transition: transform 0.15s ease, background 0.15s ease;
 }
 
 .link-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  background: #1a1a1a;
 }
 
 .link-card img {
@@ -87,15 +97,8 @@ h1 {
 }
 
 .link-card span {
-  font-size: 0.95rem;
+  font-family: "Amiri", "Georgia", serif;
+  font-size: 1rem;
   font-weight: 500;
   text-align: left;
-}
-
-.link-card.text-only {
-  justify-content: center;
-}
-
-.link-card.text-only span {
-  text-align: center;
 }
